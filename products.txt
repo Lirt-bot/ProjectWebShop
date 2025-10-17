@@ -1,0 +1,9 @@
+Manga;hej;123;40.0;Storstark
+Figurine;Miku;345;20.0;Limited Ediition 2010;Polymer
+Manga;Hello;123;23.0;populärbok
+Manga;Hej;123;20.0;En sten
+Manga;Hej;123;29.0;en bok
+Manga;ko;123;23.0;hellos
+Poster;nj;123;20.0;klll
+Manga;nej;90;20.0;nej
+Manga;yu;87;20.0;po
